@@ -1,0 +1,47 @@
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>دار نوراكوفا – Noura Home (Hybrid)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>دار نوراكوفا 💙</h1>
+  <div class="status">
+    <label><input type="checkbox" id="nouraModeToggle"> Noura Mode</label>
+    <select id="provider">
+      <option value="offline">Offline</option>
+      <option value="openrouter">OpenRouter (سحابي)</option>
+    </select>
+    <input id="apiKey" type="password" placeholder="OpenRouter API Key" />
+    <button id="saveSettings">حفظ الإعدادات</button>
+    <button id="voiceBtn">🎤 تحدث</button>
+  </div>
+</header>
+
+<main>
+  <aside id="rooms">
+    <button id="addRoom">+ غرفة جديدة</button>
+    <ul id="roomList"></ul>
+  </aside>
+
+  <section id="chat">
+    <div id="messages"></div>
+    <div id="composer">
+      <input id="input" placeholder="اكتب هنا… ثم Enter" />
+      <button id="send">إرسال</button>
+      <button id="speak">🔈 اقرأ الرد</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <small>نسخة هجينة. كل الأرشيف يُحفظ محليًا عندك.</small>
+</footer>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

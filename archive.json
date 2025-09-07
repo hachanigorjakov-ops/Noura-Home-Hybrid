@@ -1,0 +1,10 @@
+{
+  "rooms": [],
+  "settings": {
+    "provider": "offline",
+    "openrouter_key": "",
+    "model": "openrouter/auto",
+    "passphrase": "noura",
+    "noura_mode": false
+  }
+}
